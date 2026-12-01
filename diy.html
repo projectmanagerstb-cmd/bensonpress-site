@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DIY Documentation Center | Benson Press</title>
+<meta name="description" content="Plain-English DIY documentation kits. Pick your state and your goal. At your pace. On your terms.">
+<link rel="canonical" href="https://bensonpress.com/diy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Benson Press">
+<meta property="og:title" content="DIY Documentation Center | Benson Press">
+<meta property="og:description" content="Plain-English DIY documentation kits. Pick your state and your goal. At your pace. On your terms.">
+<meta property="og:url" content="https://bensonpress.com/diy.html">
+<meta property="og:image" content="https://bensonpress.com/og.jpg?v=20261110">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DIY Documentation Center | Benson Press">
+<meta name="twitter:description" content="Plain-English DIY documentation kits. Pick your state and your goal. At your pace. On your terms.">
+<link rel="icon" href="favicon.ico?v=20261110" sizes="any">
+<link rel="icon" type="image/png" href="favicon-32.png?v=20261110" sizes="32x32">
+<link rel="icon" type="image/png" href="favicon-16.png?v=20261110" sizes="16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261110">
+<link rel="icon" type="image/png" href="icon-512.png?v=20261110" sizes="512x512">
+<meta name="theme-color" content="#000110">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261201">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="index.html"><picture class="brand-lockup"><source srcset="brand/quill-lockup-600.webp?v=20261110 1x, brand/quill-lockup-1200.webp?v=20261110 2x" type="image/webp"><img src="brand/quill-lockup-600.png?v=20261110" alt="Benson Press" width="600" height="281"></picture><picture class="brand-mark"><source srcset="brand/quill-mark.webp?v=20261110" type="image/webp"><img src="brand/quill-mark.png?v=20261110" alt="" width="256" height="246"></picture></a>
+<input class="nav-check" id="nav-check" type="checkbox" aria-controls="site-nav">
+<label class="nav-toggle" for="nav-check"><span class="nav-bars" aria-hidden="true"></span><span class="when-closed">Menu</span><span class="when-open">Close</span></label>
+<nav id="site-nav" aria-label="Primary"><ul><li><a href="index.html">Home</a></li><li><a href="publishing.html">Publishing</a></li><li><a href="bookmovie.html">BookMovie</a></li><li><a href="shop.html">Shop</a></li><li><a href="diy.html" aria-current="page">DIY Kits</a></li><li><a href="readalong.html">Read Along</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li class="nav-cart"><a href="cart.html">Cart</a></li></ul></nav><a class="cart-icon-link" href="cart.html" data-cart-link aria-label="Cart"><svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.17 14.75l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25z"/></svg><span class="cart-badge" data-cart-count hidden></span></a></div></header>
+<main id="main">
+<section>
+<div class="wrap">
+<article class="tile span-12">
+<p class="eyebrow">DIY Documentation Center</p>
+<h1>Build your business. Protect your future.</h1>
+<p class="diy-lead">Professional DIY documentation kits. At your pace. On your terms.</p>
+<p class="prose">Plain-English kits that walk you through real government forms, one step at a time. Pick your state and your goal to start.</p>
+<p class="actions"><a class="btn solid" href="#kits">Find my kit</a> <a class="btn" href="#roadmap">See the 7-step roadmap</a></p>
+</article>
+</div>
+</section>
+<section id="kits">
+<div class="wrap">
+<div class="diy-picker tile">
+<div class="diy-field">
+<label for="state">1. Your state</label>
+<select id="state" name="state"></select>
+</div>
+<div>
+<p class="diy-goals-label" id="goal-label">2. Your goal</p>
+<div class="diy-goals" id="goals" role="group" aria-labelledby="goal-label"></div>
+</div>
+</div>
+<p class="diy-note" id="statemsg" hidden></p>
+<div class="diy-toolbar">
+<h2 id="listtitle">Launch kits</h2>
+<label class="diy-toggle" for="show-all"><input type="checkbox" id="show-all"> Show full catalog (planned kits too)</label>
+</div>
+<p class="diy-count" id="count" aria-live="polite">Loading kits…</p>
+<div class="bento" id="grid"></div>
+</div>
+</section>
+<section id="roadmap">
+<div class="wrap">
+<header class="page-head">
+<p class="eyebrow">How every kit works</p>
+<h2>The Benson Press DIY Roadmap</h2>
+<p>Every kit follows the same seven steps, so you always know where you are and what comes next.</p>
+</header>
+<ol class="diy-steps">
+<li class="diy-step"><span class="num">1</span><b>Understand</b><span>Learn what it is and why it matters.</span></li>
+<li class="diy-step"><span class="num">2</span><b>Qualify</b><span>Check that you are eligible.</span></li>
+<li class="diy-step"><span class="num">3</span><b>Prepare</b><span>Gather the papers and facts you need.</span></li>
+<li class="diy-step"><span class="num">4</span><b>Complete</b><span>Fill out the forms.</span></li>
+<li class="diy-step"><span class="num">5</span><b>Verify</b><span>Check every detail before you file.</span></li>
+<li class="diy-step"><span class="num">6</span><b>Submit</b><span>File with the right office.</span></li>
+<li class="diy-step"><span class="num">7</span><b>Maintain</b><span>Stay current with renewals and deadlines.</span></li>
+</ol>
+</div>
+</section>
+<section id="federal-soon">
+<div class="wrap">
+<header class="page-head">
+<p class="eyebrow">Coming soon</p>
+<h2>Federal contracting kits</h2>
+</header>
+<div class="diy-soon">
+<article class="tile diy-card">
+<div class="diy-pills"><span class="diy-pill">Federal</span></div>
+<h3>SDVOSB Certification Kit</h3>
+<p>Get your Service-Disabled Veteran-Owned Small Business certification through SBA VetCert. Step-by-step screens, a document checklist, and a 3-year renewal plan.</p>
+<p class="diy-price" id="price-sdvosb">$147</p>
+<button class="btn" type="button" disabled>Coming soon</button>
+</article>
+<article class="tile diy-card">
+<div class="diy-pills"><span class="diy-pill">Federal</span></div>
+<h3>SAM.gov Registration Kit</h3>
+<p>Register in SAM.gov, get your Unique Entity ID, and keep your record active every year so you can bid on federal work.</p>
+<p class="diy-price" id="price-sam">$24.99</p>
+<button class="btn" type="button" disabled>Coming soon</button>
+</article>
+</div>
+</div>
+</section>
+<section id="disclaimer">
+<div class="wrap">
+<article class="tile span-12">
+<h2>Important disclaimer</h2>
+<p class="diy-disclaimer">Benson Press provides educational publications, self-help resources, administrative documentation kits, and general business information designed to support independent research and informed decision-making. Benson Press is not a law firm and does not provide legal, tax, accounting, or investment advice. Purchasing or using our products does not establish an attorney-client relationship. Customers are responsible for verifying applicable requirements, determining the suitability of documents for their circumstances, and completing and submitting their own documentation. Where appropriate, customers should consult a qualified licensed professional. Government filing fees, certification fees, notarization costs, and third-party professional services are not included unless expressly stated. Purchasing a guide does not guarantee government approval, certification, funding, or any legal outcome.</p>
+</article>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><div><picture class="footer-logo"><source srcset="brand/quill-lockup-600.webp?v=20261110" type="image/webp"><img src="brand/quill-lockup-600.png?v=20261110" alt="Benson Press" width="600" height="281"></picture><br>Publishing<br><span class="footer-books">Books: <a href="publishing.html">BlackOPS:SLAP</a> · <a href="publishing.html#establishing-a-pmo">Establishing A PMO</a> · <a href="beautifully-me.html">Beautifully Me</a> · <a href="boldly-me.html">Boldly Me</a></span><br><a href="bookmovie.html">BookMovie</a></div>
+<div><a href="mailto:sean@bensonpress.com">sean@bensonpress.com</a><br><a href="https://blackops-saga.com">blackops-saga.com</a><br><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a><br>Project management consulting: <a href="https://consulting.bensonpress.com">Benson Press Consulting</a> · <a href="diy.html" aria-current="page">DIY Kits</a><br>&copy; 2026 Sean Benson. All rights reserved. Educational use only. Not legal or tax advice.</div></div></footer>
+<script src="site.js?v=20261120"></script>
+<script src="assets/js/cart.js?v=20261121"></script>
+<script src="assets/js/diy.js?v=20261201"></script>
+</body>
+</html>
