@@ -61,7 +61,8 @@
     if (product.status === "draft_in_review") {
       pills.appendChild(el("span", { class: "diy-pill rev", text: catalog.status_labels.draft_in_review || "In review" }));
     }
-    if (product.flags && product.flags.indexOf("rules_changing") !== -1) {
+    var flags = product.flags || product.badges || [];
+    if (flags.indexOf("rules_changing") !== -1) {
       pills.appendChild(el("span", { class: "diy-pill warn", text: catalog.status_labels.rules_changing || "Rules changing" }));
     }
     if (product.status === "on_hold") {
@@ -69,6 +70,16 @@
     }
 
     var article = el("article", { class: "tile diy-card span-4" });
+    if (product.cover_image) {
+      var cover = el("div", { class: "diy-cover" });
+      cover.appendChild(el("img", {
+        src: product.cover_image,
+        alt: product.name + " cover",
+        width: "900",
+        height: "1165"
+      }));
+      article.appendChild(cover);
+    }
     article.appendChild(pills);
     article.appendChild(el("h3", { text: product.name }));
     article.appendChild(el("p", { text: product.description || "Part of the DIY documentation catalog." }));

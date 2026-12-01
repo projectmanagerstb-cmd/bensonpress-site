@@ -7,7 +7,7 @@
     "tagline": "Your Business. Your Future. Your Legacy.",
     "hero_title": "Build your business. Protect your future.",
     "hero_sub": "Professional DIY documentation kits. At your pace. On your terms.",
-    "copyright": "© 2026 Sean Benson. All rights reserved."
+    "copyright": "\u00a9 2026 Sean Benson. All rights reserved."
   },
   "states": [
     {
@@ -172,7 +172,7 @@
       "description": "Start a California sole proprietorship: DBA, licenses, seller's permit and taxes.",
       "whats_inside": [],
       "cover_image": null,
-      "applicable_laws": "Bus. & Prof. Code §17900 et seq. (FBN)",
+      "applicable_laws": "Bus. & Prof. Code \u00a717900 et seq. (FBN)",
       "official_sources": "calgold.ca.gov; county clerk; cdtfa.ca.gov",
       "last_verified": null,
       "next_review": null,
@@ -206,8 +206,8 @@
         "First-year tax timeline and fee tiers",
         "Fillable worksheets and checklists"
       ],
-      "cover_image": "img/cover-ca-llc.png",
-      "applicable_laws": "Cal. Corp. Code Title 2.6 (Revised Uniform LLC Act, §17701.01 et seq.); Cal. Rev. & Tax. Code §§17941, 17942; Gov. Code §12190 (fees)",
+      "cover_image": "assets/diy/cover-ca-llc.jpg",
+      "applicable_laws": "Cal. Corp. Code Title 2.6 (Revised Uniform LLC Act, \u00a717701.01 et seq.); Cal. Rev. & Tax. Code \u00a7\u00a717941, 17942; Gov. Code \u00a712190 (fees)",
       "official_sources": "bizfileonline.sos.ca.gov; sos.ca.gov/business-programs; ftb.ca.gov (FTB 3522, 3536, 568); irs.gov/ein; calgold.ca.gov; fincen.gov/boi",
       "last_verified": "2026-12-01",
       "next_review": "2027-03-01",
@@ -637,8 +637,8 @@
         "Document checklist",
         "3-year renewal timeline"
       ],
-      "cover_image": "img/cover-mission-certified.png",
-      "applicable_laws": "13 CFR Part 128; 15 U.S.C. §657f; 38 U.S.C. §8127 (VA)",
+      "cover_image": null,
+      "applicable_laws": "13 CFR Part 128; 15 U.S.C. \u00a7657f; 38 U.S.C. \u00a78127 (VA)",
       "official_sources": "veterans.certify.sba.gov; certifications.sba.gov; sba.gov/federal-contracting/contracting-assistance-programs/veteran-contracting-assistance-programs; sam.gov",
       "last_verified": "2026-12-01",
       "next_review": "2027-03-01",
@@ -678,8 +678,8 @@
         "Cal eProcure screen walk-through (illustrated)",
         "Renewal timeline and tracker"
       ],
-      "cover_image": "img/cover-mission-certified.png",
-      "applicable_laws": "Cal. Mil. & Vet. Code §999 et seq.; Cal. Code Regs. tit. 2, §1896.60 et seq. (§1896.81 eligibility)",
+      "cover_image": null,
+      "applicable_laws": "Cal. Mil. & Vet. Code \u00a7999 et seq.; Cal. Code Regs. tit. 2, \u00a71896.60 et seq. (\u00a71896.81 eligibility)",
       "official_sources": "dgs.ca.gov/PD/Services/Page-Content/Procurement-Division-Services-List-Folder/Apply-for-or-Re-apply-as-Small-Business-Disabled-Veteran-Business-Enterprise; caleprocure.ca.gov",
       "last_verified": "2026-12-01",
       "next_review": "2027-03-01",
@@ -719,8 +719,8 @@
         "One combined document checklist",
         "Certification maintenance calendar"
       ],
-      "cover_image": "img/cover-mission-certified.png",
-      "applicable_laws": "13 CFR Part 128; Cal. Mil. & Vet. Code §999 et seq.; Cal. Code Regs. tit. 2, §1896.60 et seq. (§1896.81 eligibility)",
+      "cover_image": "assets/diy/cover-mission-certified.jpg",
+      "applicable_laws": "13 CFR Part 128; Cal. Mil. & Vet. Code \u00a7999 et seq.; Cal. Code Regs. tit. 2, \u00a71896.60 et seq. (\u00a71896.81 eligibility)",
       "official_sources": "veterans.certify.sba.gov; sam.gov; caleprocure.ca.gov; dgs.ca.gov",
       "last_verified": "2026-12-01",
       "next_review": "2027-03-01",
@@ -910,7 +910,7 @@
       "description": "California Small Business (SB) certification through DGS and Cal eProcure.",
       "whats_inside": [],
       "cover_image": null,
-      "applicable_laws": "Gov. Code §14835 et seq.; Cal. Code Regs. tit. 2, §1896 et seq.",
+      "applicable_laws": "Gov. Code \u00a714835 et seq.; Cal. Code Regs. tit. 2, \u00a71896 et seq.",
       "official_sources": "dgs.ca.gov; caleprocure.ca.gov",
       "last_verified": null,
       "next_review": null,
