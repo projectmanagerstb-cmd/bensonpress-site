@@ -1,73 +1,57 @@
 (function () {
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-  var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
-  if (!tabs.length || panels.some(function (p) { return !p; })) return;
-  var ids = panels.map(function (p) { return p.id; });
-  var homeId = ids.indexOf("home") >= 0 ? "home" : ids[0];
-  document.documentElement.classList.add("js-tabs");
+  var pages = Array.prototype.slice.call(document.querySelectorAll(".c-page"));
+  if (!pages.length) return;
+  var ids = pages.map(function (p) { return p.id; });
+  var links = Array.prototype.slice.call(document.querySelectorAll("#c-links a"));
+  var menu = document.querySelector(".c-menu");
+  var nav = document.getElementById("c-links");
+  document.documentElement.classList.add("js-pages");
 
-  function show(id, focus) {
-    var i = ids.indexOf(id);
-    if (i < 0) i = ids.indexOf(homeId);
-    if (i < 0) i = 0;
-    tabs.forEach(function (t, n) {
-      var on = n === i;
-      t.setAttribute("aria-selected", on ? "true" : "false");
-      t.tabIndex = on ? 0 : -1;
-      panels[n].hidden = !on;
-    });
-    if (focus) tabs[i].focus();
-    return ids[i];
-  }
-
-  function fromHash() {
+  function current() {
     var h = (location.hash || "").replace("#", "");
-    if (ids.indexOf(h) >= 0) return h;
-    if (h) {
-      var el = document.getElementById(h);
-      var home = document.getElementById(homeId);
-      if (el && home && home.contains(el)) return homeId;
-    }
-    return homeId;
+    return ids.indexOf(h) >= 0 ? h : "home";
   }
 
-  function setHash(id) {
-    var next = "#" + id;
-    if (location.hash === next) return;
-    if (history.pushState) history.pushState(null, "", next);
-    else location.hash = id;
+  function show(id) {
+    pages.forEach(function (p) { p.hidden = p.id !== id; });
+    links.forEach(function (a) {
+      if (a.getAttribute("data-page") === id) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
+    });
+    var page = document.getElementById(id);
+    var t = page && page.getAttribute("data-title");
+    var tmp = document.createElement("textarea");
+    tmp.innerHTML = t || "";
+    document.title = (id === "home" ? "Benson Press | Knowledge into action" : tmp.value + " | Benson Press");
+    if (nav) nav.classList.remove("open");
+    if (menu) menu.setAttribute("aria-expanded", "false");
   }
 
-  tabs.forEach(function (t, n) {
-    t.addEventListener("click", function (e) {
-      e.preventDefault();
-      setHash(show(ids[n]));
-      var bar = document.getElementById("biz-tabs");
-      if (bar && bar.scrollIntoView) bar.scrollIntoView({ block: "start" });
+  if (menu && nav) {
+    menu.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      menu.setAttribute("aria-expanded", String(open));
     });
-    t.addEventListener("keydown", function (e) {
-      var k = e.key, to = -1;
-      if (k === "ArrowRight") to = (n + 1) % tabs.length;
-      else if (k === "ArrowLeft") to = (n - 1 + tabs.length) % tabs.length;
-      else if (k === "Home") to = 0;
-      else if (k === "End") to = tabs.length - 1;
-      if (to < 0) return;
-      e.preventDefault();
-      var id = show(ids[to], true);
-      if (history.replaceState) history.replaceState(null, "", "#" + id);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        menu.setAttribute("aria-expanded", "false");
+        menu.focus();
+      }
     });
-  });
+  }
 
+  // Links with data-page switch the visible page and update the hash.
   document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest("a[data-tab]");
+    var a = e.target.closest && e.target.closest("a[data-page]");
     if (!a) return;
+    var id = a.getAttribute("data-page");
     e.preventDefault();
-    var id = show(a.getAttribute("data-tab"));
-    setHash(id);
-    var bar = document.getElementById("biz-tabs");
-    if (bar && bar.scrollIntoView) bar.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    show(id);
+    window.scrollTo(0, 0);
   });
 
-  window.addEventListener("hashchange", function () { show(fromHash()); });
-  show(fromHash());
+  window.addEventListener("hashchange", function () { show(current()); window.scrollTo(0, 0); });
+  show(current());
 })();
