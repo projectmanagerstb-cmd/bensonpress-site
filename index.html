@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261124">
-<link rel="stylesheet" href="landing.css?v=20261202">
+<link rel="stylesheet" href="landing.css?v=20261202b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,13 +50,23 @@
 <label class="nav-toggle" for="nav-check"><span class="nav-bars" aria-hidden="true"></span><span class="when-closed">Menu</span><span class="when-open">Close</span></label>
 <nav id="site-nav" aria-label="Primary"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="publishing.html">Publishing</a></li><li><a href="bookmovie.html">BookMovie</a></li><li><a href="shop.html">Shop</a></li><li><a href="readalong.html">Read Along</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li class="nav-cart"><a href="cart.html">Cart</a></li></ul></nav><a class="cart-icon-link" href="cart.html" data-cart-link aria-label="Cart"><svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.17 14.75l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25z"/></svg><span class="cart-badge" data-cart-count hidden></span></a></div></header>
 <main id="main">
+<section class="biz-tabs" id="biz-tabs"><div class="wrap">
+<div role="tablist" aria-label="Benson Press sections">
+<a class="biz-tab" role="tab" id="tab-home" href="#home" aria-controls="home" aria-selected="true"><span class="name">Home</span></a>
+<a class="biz-tab" role="tab" id="tab-publishing" href="#publishing" aria-controls="publishing" aria-selected="false" tabindex="-1"><span class="name">Publishing</span></a>
+<a class="biz-tab" role="tab" id="tab-consulting" href="#consulting" aria-controls="consulting" aria-selected="false" tabindex="-1" aria-label="Project Management Consulting"><span class="name"><span class="name-full">Project Management Consulting</span><span class="name-short">PM Consulting</span></span></a>
+<a class="biz-tab" role="tab" id="tab-diy" href="#diy" aria-controls="diy" aria-selected="false" tabindex="-1" aria-label="DIY Business Solutions"><span class="name"><span class="name-full">DIY Business Solutions</span><span class="name-short">DIY Solutions</span></span></a>
+</div>
+</div></section>
+
+<section class="biz-panel" id="home" role="tabpanel" aria-labelledby="tab-home">
 <section><div class="wrap">
 <article class="tile span-12 hero-home landing-hero">
 <div>
-<p class="eyebrow">An independent press</p>
-<h1>Your business. <span class="gold">Your future.</span> Your legacy.</h1>
-<p class="lead">Founded by Sean T. Benson, Benson Press publishes books that inform, inspire, and endure, advises organizations on project management, and builds do-it-yourself business documentation kits.</p>
-<p class="actions"><a class="btn solid" href="#publishing" data-tab="publishing">Publishing</a> <a class="btn" href="#consulting" data-tab="consulting">PM Consulting</a> <a class="btn" href="#diy" data-tab="diy">DIY Solutions</a></p>
+<p class="eyebrow">The Imprint</p>
+<h1>Founded by Sean T.&nbsp;Benson</h1>
+<p class="lead">Benson Press is an independent imprint founded by Sean T. Benson. We publish a small, deliberate list, and we hold every title to the same standard: tell the truth about the people in it, and give the reader a story worth their time.</p>
+<p class="actions"><a class="btn solid" href="#services">Our services</a> <a class="btn" href="#founder">Our founder</a></p>
 </div>
 <div class="hero-mark">
 <picture>
@@ -67,16 +77,76 @@
 </div>
 </article>
 </div></section>
-
-<section class="biz-tabs" id="biz-tabs"><div class="wrap">
-<div role="tablist" aria-label="Business sections">
-<a class="biz-tab" role="tab" id="tab-publishing" href="#publishing" aria-controls="publishing" aria-selected="true"><span class="num">01</span><span class="name">Publishing</span><span class="sub">Military fiction, children&rsquo;s books, and guidebooks for project leaders.</span></a>
-<a class="biz-tab" role="tab" id="tab-consulting" href="#consulting" aria-controls="consulting" aria-selected="false" tabindex="-1"><span class="num">02</span><span class="name">Project Management Consulting</span><span class="sub">PMO strategy, responsible AI governance, and team training.</span></a>
-<a class="biz-tab" role="tab" id="tab-diy" href="#diy" aria-controls="diy" aria-selected="false" tabindex="-1"><span class="num">03</span><span class="name">DIY Business Solutions</span><span class="sub">Plain-English documentation kits for starting, certifying, and running a business.</span></a>
+<section><div class="wrap">
+<header class="page-head">
+<p class="eyebrow">Who we are</p>
+<h2>An independent imprint</h2>
+</header>
+<div class="bento">
+<article class="tile span-6">
+<p class="eyebrow">What we do</p>
+<h3>We publish books that inform, inspire, and endure.</h3>
+<p>We also advise organizations on project management, and we build do-it-yourself business documentation kits.</p>
+</article>
+<article class="tile span-6">
+<p class="eyebrow">The imprint</p>
+<h3>Our first list</h3>
+<p>Our first list is the BlackOPS military saga, a three-book story of service, family, and the country those who serve are sworn to defend.</p>
+</article>
 </div>
 </div></section>
+<section id="founder"><div class="wrap">
+<article class="tile span-12">
+<div class="bio-layout">
+<picture><source srcset="assets/img/sean-benson.webp" type="image/webp"><img src="assets/img/sean-benson.jpg" alt="Sean T. Benson" width="800" height="800" loading="lazy"></picture>
+<div>
+<p class="eyebrow">Founder</p>
+<h2>Sean T. Benson</h2>
+<p>Sean T. Benson is a 21-year U.S. Marine Corps veteran, a retired GySgt, an educator, and the founder of Benson Press. He teaches leadership and project management at the university level.</p>
+<p>He is an author, educator, technology leader, and retired United States Marine whose work reflects a lifelong commitment to leadership, learning, service, and personal growth. As a writer, he draws from professional experience, education, military service, leadership, and life lessons to create work that is practical, thoughtful, and grounded in real-world experience.</p>
+<p>Over his career he has led projects and teams across the military, government, healthcare, transportation, cybersecurity, and information technology sectors, with a focus on organizational leadership. He is the author of the BlackOPS saga and of <a href="publishing.html#establishing-a-pmo">Establishing A PMO</a>.</p>
+<p class="actions"><a class="btn" href="about.html">About Sean</a></p>
+</div>
+</div>
+</article>
+</div></section>
+<section id="services"><div class="wrap">
+<header class="page-head">
+<p class="eyebrow">Services we offer</p>
+<h2>Our services</h2>
+<p class="prose">Open a tab to see the books, services, and kits in each line.</p>
+</header>
+<div class="bento service-cards">
+<article class="tile span-4">
+<p class="eyebrow">01</p>
+<h3>Publishing</h3>
+<p>Military fiction, children&rsquo;s books, and guidebooks for project leaders.</p>
+<p class="actions"><a class="btn solid" href="#publishing" data-tab="publishing">See our books</a></p>
+</article>
+<article class="tile span-4">
+<p class="eyebrow">02</p>
+<h3>Project Management Consulting</h3>
+<p>PMO strategy, responsible AI governance, and team training.</p>
+<p class="actions"><a class="btn solid" href="#consulting" data-tab="consulting">See our services</a></p>
+</article>
+<article class="tile span-4">
+<p class="eyebrow">03</p>
+<h3>DIY Business Solutions</h3>
+<p>Plain-English documentation kits for starting, certifying, and running a business.</p>
+<p class="actions"><a class="btn solid" href="#diy" data-tab="diy">See our kits</a></p>
+</article>
+</div>
+</div></section>
+<section><div class="wrap">
+<article class="tile span-12">
+<p class="eyebrow">Contact</p>
+<h2>Get in touch</h2>
+<p>For publishing, speaking, media, consulting, and other inquiries, send a message. It is delivered to sean@bensonpress.com.</p>
+<p class="actions"><a class="btn solid" href="contact.html">Contact</a></p>
+</article>
+</div></section>
+</section>
 
-<!-- ============ PUBLISHING ============ -->
 <section class="biz-panel" id="publishing" role="tabpanel" aria-labelledby="tab-publishing"><div class="wrap">
 <header class="biz-head">
 <div>
@@ -128,9 +198,26 @@
 <p class="actions"><a class="btn" href="events.html">Event details</a></p>
 </article>
 </div>
+
+<div class="bento more-strip" style="margin-top:16px">
+<article class="tile span-4">
+<picture><source srcset="assets/bookmovie/wordmark.webp" type="image/webp"><img class="wordmark" src="assets/bookmovie/wordmark.png" alt="BookMovie" width="1200" height="401" loading="lazy"></picture>
+<p>Where literature meets cinema. A new publishing format, now at concept and prototype stage.</p>
+<p class="actions"><a class="btn" href="bookmovie.html">Discover BookMovie</a></p>
+</article>
+<article class="tile span-4">
+<h3>Shop</h3>
+<p>Signed copies of Sean T. Benson&rsquo;s books, shipping included, and BlackOPS Gear.</p>
+<p class="actions"><a class="btn" href="shop.html">Visit the shop</a></p>
+</article>
+<article class="tile span-4">
+<h3>Read Along</h3>
+<p>Read, and listen to, Chapter One of BlackOPS:SLAP, read by the author.</p>
+<p class="actions"><a class="btn" href="readalong.html">Start reading</a></p>
+</article>
+</div>
 </div></section>
 
-<!-- ============ PROJECT MANAGEMENT CONSULTING ============ -->
 <section class="biz-panel" id="consulting" role="tabpanel" aria-labelledby="tab-consulting"><div class="wrap">
 <header class="biz-head">
 <div>
@@ -183,7 +270,6 @@
 </div>
 </div></section>
 
-<!-- ============ DIY BUSINESS SOLUTIONS ============ -->
 <section class="biz-panel" id="diy" role="tabpanel" aria-labelledby="tab-diy"><div class="wrap">
 <header class="biz-head">
 <div>
@@ -222,47 +308,11 @@
 </article>
 </div>
 </div></section>
-
-<!-- ============ MORE FROM BENSON PRESS ============ -->
-<section class="more-strip"><div class="wrap">
-<header class="page-head"><p class="eyebrow">More from Benson Press</p></header>
-<div class="bento">
-<article class="tile span-4">
-<picture><source srcset="assets/bookmovie/wordmark.webp" type="image/webp"><img class="wordmark" src="assets/bookmovie/wordmark.png" alt="BookMovie" width="1200" height="401" loading="lazy"></picture>
-<p>Where literature meets cinema. A new publishing format, now at concept and prototype stage.</p>
-<p class="actions"><a class="btn" href="bookmovie.html">Discover BookMovie</a></p>
-</article>
-<article class="tile span-4">
-<h3>Shop</h3>
-<p>Signed copies of Sean T. Benson&rsquo;s books, shipping included, and BlackOPS Gear.</p>
-<p class="actions"><a class="btn" href="shop.html">Visit the shop</a></p>
-</article>
-<article class="tile span-4">
-<h3>Read Along</h3>
-<p>Read, and listen to, Chapter One of BlackOPS:SLAP, read by the author.</p>
-<p class="actions"><a class="btn" href="readalong.html">Start reading</a></p>
-</article>
-</div>
-</div></section>
-
-<section><div class="wrap">
-<article class="tile span-12">
-<div class="bio-layout">
-<picture><source srcset="assets/img/sean-benson.webp" type="image/webp"><img src="assets/img/sean-benson.jpg" alt="Sean T. Benson" width="800" height="800" loading="lazy"></picture>
-<div>
-<p class="eyebrow">Founder</p>
-<h2>Sean T. Benson</h2>
-<p>Sean T. Benson is a 21-year U.S. Marine Corps veteran, a retired GySgt, an educator, and the founder of Benson Press. He teaches leadership and project management at the university level.</p>
-<p class="actions"><a class="btn" href="about.html">About Sean</a> <a class="btn solid" href="contact.html">Get in touch</a></p>
-</div>
-</div>
-</article>
-</div></section>
 </main>
 <footer><div class="wrap"><div><picture class="footer-logo"><source srcset="brand/quill-lockup-600.webp?v=20261110" type="image/webp"><img src="brand/quill-lockup-600.png?v=20261110" alt="Benson Press" width="600" height="281"></picture><br>Publishing · <a href="bookmovie.html">BookMovie</a></div>
 <div><a href="mailto:sean@bensonpress.com">sean@bensonpress.com</a><br><a href="https://blackops-saga.com">blackops-saga.com</a><br><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a><br>Project management consulting: <a href="https://consulting.bensonpress.com">Benson Press Consulting</a><br>&copy; Benson Press</div></div></footer>
 <script src="site.js?v=20261120"></script>
 <script src="assets/js/cart.js?v=20261121"></script>
-<script src="assets/js/landing.js?v=20261202"></script>
+<script src="assets/js/landing.js?v=20261202b"></script>
 </body>
 </html>
