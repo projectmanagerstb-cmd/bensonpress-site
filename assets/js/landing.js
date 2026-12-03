@@ -1,0 +1,57 @@
+(function () {
+  var pages = Array.prototype.slice.call(document.querySelectorAll(".c-page"));
+  if (!pages.length) return;
+  var ids = pages.map(function (p) { return p.id; });
+  var links = Array.prototype.slice.call(document.querySelectorAll("#c-links a"));
+  var menu = document.querySelector(".c-menu");
+  var nav = document.getElementById("c-links");
+  document.documentElement.classList.add("js-pages");
+
+  function current() {
+    var h = (location.hash || "").replace("#", "");
+    return ids.indexOf(h) >= 0 ? h : "home";
+  }
+
+  function show(id) {
+    pages.forEach(function (p) { p.hidden = p.id !== id; });
+    links.forEach(function (a) {
+      if (a.getAttribute("data-page") === id) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
+    });
+    var page = document.getElementById(id);
+    var t = page && page.getAttribute("data-title");
+    var tmp = document.createElement("textarea");
+    tmp.innerHTML = t || "";
+    document.title = (id === "home" ? "Benson Press | Knowledge into action" : tmp.value + " | Benson Press");
+    if (nav) nav.classList.remove("open");
+    if (menu) menu.setAttribute("aria-expanded", "false");
+  }
+
+  if (menu && nav) {
+    menu.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      menu.setAttribute("aria-expanded", String(open));
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        menu.setAttribute("aria-expanded", "false");
+        menu.focus();
+      }
+    });
+  }
+
+  // Links with data-page switch the visible page and update the hash.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-page]");
+    if (!a) return;
+    var id = a.getAttribute("data-page");
+    e.preventDefault();
+    if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    show(id);
+    window.scrollTo(0, 0);
+  });
+
+  window.addEventListener("hashchange", function () { show(current()); window.scrollTo(0, 0); });
+  show(current());
+})();
