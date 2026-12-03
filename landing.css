@@ -186,6 +186,23 @@ body.corp .c-footer a:hover{color:#E9C98D;text-decoration:underline}
 }
 @media(prefers-reduced-motion:reduce){body.corp .c-btn,.c-card{transition:none}}
 
+
+/* Technology: featured kit + coming-soon video */
+body.corp a.c-feature-kit{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:center;background:#fff;border:1px solid #DDDCD6;border-radius:14px;padding:22px 26px;margin-top:26px;text-decoration:none;color:#142A40}
+body.corp a.c-feature-kit:hover{border-color:#C5A05E;color:#142A40}
+.c-feature-kit picture{display:block;max-width:180px}
+.c-feature-kit img{display:block;width:100%;height:auto;border-radius:10px}
+.c-feature-kit h3{margin:.15em 0 .35em;font-size:2rem}
+.c-feature-kit p{margin:0 0 .7em;color:#3F5062}
+body.corp a.c-feature-kit .c-link{color:#73501C}
+body.corp a.c-feature-kit:hover .c-link{color:#0B1929;text-decoration:underline}
+.c-video-wrap{margin:22px 0 16px;border-radius:14px;overflow:hidden;background:#0B1929;box-shadow:0 10px 32px rgba(11,25,41,.16)}
+video.c-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0B1929;vertical-align:middle}
+@media(max-width:680px){
+  body.corp a.c-feature-kit{grid-template-columns:1fr;padding:18px;gap:16px}
+  .c-feature-kit picture{max-width:200px}
+}
+
 /* keep the existing cart drawer looking exactly as it does on the other pages (corp redefines the text/link vars) */
 body.corp .cart-drawer{--bp-text:#FBF0C2;--bp-link:var(--bp-accent-gold);color:#FBF0C2}
 body.corp .cart-drawer h1,body.corp .cart-drawer h2,body.corp .cart-drawer h3{color:#FBF0C2}
