@@ -54,4 +54,18 @@
 
   window.addEventListener("hashchange", function () { show(current()); window.scrollTo(0, 0); });
   show(current());
+
+  /* DIY: "Select your state" opens an email to sean@bensonpress.com (nothing is stored) */
+  var sf = document.getElementById("state-form");
+  if (sf) {
+    sf.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var sel = document.getElementById("state-select");
+      if (!sel || !sel.value) return;
+      var st = sel.value;
+      location.href = "mailto:sean@bensonpress.com?subject=" +
+        encodeURIComponent("DIY kits: state interest - " + st) +
+        "&body=" + encodeURIComponent("Please let me know when state-specific DIY kit editions for " + st + " are available.");
+    });
+  }
 })();

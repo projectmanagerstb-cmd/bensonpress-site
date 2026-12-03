@@ -203,6 +203,77 @@ video.c-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:
   .c-feature-kit picture{max-width:200px}
 }
 
+
+/* DIY Solutions: Coming Soon catalog */
+.c-diyhero .c-wrap{max-width:860px}
+.c-diy-logo{display:block;width:190px;max-width:60%;margin:0 0 4px}
+.c-diy-logo img{display:block;width:100%;height:auto}
+.c-diy-copy{margin:0 0 26px;color:#AEB9C4;font-size:.72rem}
+.c-diy-kicker{margin:-.2em 0 .5em;font-size:.82rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#fff}
+.c-diyhero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:0 0 .3em}
+.c-soon-eyebrow{color:#8A6422}
+.c-fine{font-size:.82rem;color:#526171;margin:18px 0 0}
+
+/* 3D book cover template (navy, gold border, spine, page edge, gold band, product code) */
+.c-book3d{position:relative;container-type:inline-size;width:100%;aspect-ratio:112/147;filter:drop-shadow(0 12px 16px rgba(11,25,41,.3))}
+.c-b3-face{position:absolute;left:0;top:0;width:100%;height:95.2%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;
+  padding:8cqw 9.4cqw 8cqw 18.5cqw;border:1px solid #C5A05E;border-radius:9cqw 0 0 9cqw / 8cqw 0 0 8cqw;
+  background:linear-gradient(90deg,#081727 0,#081727 8.9%,#B9975B 8.9%,#B9975B 9.5%,#18354E 9.5%,#18354E 100%);color:#fff;text-align:center;overflow:hidden}
+.c-b3-face::before{content:"";position:absolute;top:4.6cqw;bottom:4.6cqw;left:14.3cqw;right:5.4cqw;border:1px solid rgba(185,151,91,.85);pointer-events:none}
+.c-b3-logo{width:84%;flex:0 0 auto}
+.c-b3-logo picture{display:block}
+.c-b3-logo img{display:block;width:100%;height:auto}
+.c-b3-rule{display:block;width:100%;height:1px;background:#C5A05E;margin:3cqw 0 0;flex:0 0 auto}
+.c-b3-title{flex:1 1 auto;display:flex;align-items:center;justify-content:center;font:800 7cqw/1.18 "Source Sans 3","Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#fff;padding:2cqw 0}
+.c-b3-band{flex:0 0 auto;width:100%;box-sizing:border-box;background:#C5A05E;color:#0B1929;font:800 5.2cqw/1 "Source Sans 3",Arial,sans-serif;letter-spacing:.03em;text-transform:uppercase;padding:3.4cqw 1cqw;border-radius:1cqw}
+.c-b3-code{flex:0 0 auto;margin-top:3cqw;font:600 4.8cqw/1 "Source Sans 3",Arial,sans-serif;letter-spacing:.06em;color:#DFCCA8}
+.c-b3-copy{flex:0 0 auto;margin-top:2.6cqw;font:400 max(5.5px,3.1cqw)/1.1 "Source Sans 3",Arial,sans-serif;color:rgba(223,204,168,.85)}
+.c-b3-pages{position:absolute;left:0;right:0;top:95.2%;height:4.8%;background:#E3DED0;border:1px solid #B9975B;border-top:0;border-radius:0 0 0 9cqw / 0 0 0 4cqw;clip-path:polygon(0 0,100% 0,94.6% 100%,0 100%)}
+.c-b3-future .c-b3-band{background:transparent;border:1px solid #C5A05E;color:#E3BF7E}
+
+.c-kitgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 22px;margin-top:34px}
+.c-kitcard{display:flex;flex-direction:column;align-items:flex-start}
+.c-kitcard .c-book3d{margin-bottom:14px}
+.c-soon{display:inline-block;font-size:.64rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#0B1929;color:#E3BF7E}
+.c-kitcard h3{font-size:1.3rem;line-height:1.15;margin:.5em 0 .15em}
+.c-kitcard-ed{margin:0 0 .5em;color:#526171;font-size:.88rem;line-height:1.35}
+.c-kitcard-more{margin:0 0 .5em;font-size:.88rem;color:#3F5062;width:100%}
+.c-kitcard-more summary{cursor:pointer;font-weight:750;color:#73501C;list-style:none}
+.c-kitcard-more summary::-webkit-details-marker{display:none}
+.c-kitcard-more summary::after{content:" +"}
+.c-kitcard-more[open] summary::after{content:" \2212"}
+.c-kitcard-more p{margin:.5em 0 0}
+body.corp a.c-kitcard-notify{font-size:.88rem;margin-top:auto}
+
+.c-featlist{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.c-featlist li{border:1px solid rgba(197,160,94,.5);border-radius:12px;padding:18px 16px;font:600 1.2rem/1.2 "Cormorant Garamond",Georgia,serif;color:#fff;background:rgba(255,255,255,.04)}
+.c-featlist li::before{content:"";display:block;width:26px;height:2px;background:#C5A05E;margin-bottom:10px}
+.c-diy-line{margin:34px 0 0;font:600 1.6rem "Cormorant Garamond",Georgia,serif;color:#E3BF7E}
+.c-dark p.c-diy-edu{margin:.3em 0 0;color:#fff}
+.c-ticks{list-style:none;margin:0 0 1em;padding:0}
+.c-ticks li{position:relative;padding:5px 0 5px 26px;color:#3F5062}
+.c-ticks li::before{content:"";position:absolute;left:3px;top:.75em;width:12px;height:7px;border-left:2px solid #A77C36;border-bottom:2px solid #A77C36;transform:rotate(-45deg)}
+.c-sec-light .c-panel h3{margin-top:0}
+.c-statepick{margin-top:30px;max-width:640px;background:#fff;border:1px solid #DDDCD6;border-left:3px solid #C5A05E;border-radius:14px;padding:22px 24px}
+.c-statepick label{display:block;color:#3F5062;margin-bottom:10px}
+.c-statepick-row{display:flex;gap:12px;flex-wrap:wrap}
+.c-statepick select{flex:1 1 220px;min-width:0;padding:12px;border:1px solid #B8B5AA;border-radius:8px;font:inherit;color:#0B1929;background:#F7F5EF}
+.c-statepick .c-btn{cursor:pointer}
+.c-statepick .c-fine{margin-top:12px}
+
+.c-legacygrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 24px;margin-top:30px}
+.c-legacy{display:flex;flex-direction:column;align-items:flex-start}
+.c-legacy .c-book3d{margin-bottom:12px;max-width:230px}
+.c-legacy h3{font-size:1.2rem;line-height:1.15;margin:.2em 0 .1em}
+.c-legacy p{margin:0;font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8A6422}
+@media(max-width:1230px){.c-kitgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.c-featlist{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:980px){.c-kitgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.c-legacygrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){
+  .c-kitgrid,.c-legacygrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+  .c-kitcard h3{font-size:1.1rem}
+  .c-featlist{grid-template-columns:1fr 1fr;gap:10px}.c-featlist li{padding:14px 12px;font-size:1.05rem}
+}
+
 /* keep the existing cart drawer looking exactly as it does on the other pages (corp redefines the text/link vars) */
 body.corp .cart-drawer{--bp-text:#FBF0C2;--bp-link:var(--bp-accent-gold);color:#FBF0C2}
 body.corp .cart-drawer h1,body.corp .cart-drawer h2,body.corp .cart-drawer h3{color:#FBF0C2}
