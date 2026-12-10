@@ -55,6 +55,21 @@
   window.addEventListener("hashchange", function () { show(current()); window.scrollTo(0, 0); });
   show(current());
 
+  /* RACI pilot request (?sent=pilot returns here from FormSubmit). In-page links like #pilot-request
+     scroll without changing the hash, so the Technology & Innovation page stays visible. */
+  var pilotThanks = document.getElementById("pilot-thanks");
+  if (pilotThanks && new URLSearchParams(location.search).get("sent") === "pilot") pilotThanks.hidden = false;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]:not([data-page])');
+    if (!a) return;
+    var target = document.getElementById(a.getAttribute("href").slice(1));
+    if (!target || ids.indexOf(target.id) >= 0) return;
+    var host = target.closest(".c-page");
+    if (host && host.hidden) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
   /* DIY: "Select your state" opens an email to sean@bensonpress.com (nothing is stored) */
   var sf = document.getElementById("state-form");
   if (sf) {
