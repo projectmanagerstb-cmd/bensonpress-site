@@ -9,6 +9,7 @@
 
   function current() {
     var h = (location.hash || "").replace("#", "");
+    if (h === "events") return "publishing"; // Events area lives inside the Publishing view
     return ids.indexOf(h) >= 0 ? h : "home";
   }
 
@@ -52,8 +53,18 @@
     window.scrollTo(0, 0);
   });
 
-  window.addEventListener("hashchange", function () { show(current()); window.scrollTo(0, 0); });
+  function scrollForHash() {
+    var ev = document.getElementById("events");
+    if (location.hash === "#events" && ev) ev.scrollIntoView({ block: "start" });
+    else window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", function () { show(current()); scrollForHash(); });
   show(current());
+  if (location.hash === "#events") {
+    // images above may still be loading; settle, then jump to the Events area
+    window.addEventListener("load", function () { scrollForHash(); });
+    setTimeout(scrollForHash, 300);
+  }
 
   /* RACI pilot request (?sent=pilot returns here from FormSubmit). In-page links like #pilot-request
      scroll without changing the hash, so the Technology & Innovation page stays visible. */

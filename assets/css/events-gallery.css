@@ -1,0 +1,85 @@
+/* Events area + photo gallery (Publishing). Used on index.html#publishing and publishing.html.
+   body.corp = light corporate home page; publishing.html = dark bento theme. */
+.ev-area{scroll-margin-top:96px}
+.ev-head{margin:0 0 22px}
+.ev-eyebrow,.ev-kicker{font-size:.76rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin:0 0 .45em}
+.ev-title{margin:.1em 0 .2em}
+.ev-card{border-radius:18px;padding:26px 26px 28px}
+.ev-card-head{max-width:60rem;margin-bottom:20px}
+.ev-card-title{font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.25;margin:.1em 0 .35em}
+.ev-meta{font-weight:600;margin:0 0 .6em}
+.ev-thanks{margin:0}
+
+/* responsive grid, left-to-right reading order; uniform 4:5 tiles keep rows even */
+.ev-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ev-item{margin:0;min-width:0}
+.ev-open{display:block;position:relative;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;overflow:hidden;line-height:0}
+.ev-open picture{display:block}
+.ev-open img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;transition:transform .35s ease}
+.ev-open:hover img{transform:scale(1.03)}
+.ev-open:focus-visible{outline:3px solid #E3BF7E;outline-offset:3px}
+.ev-zoom{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:rgba(0,1,16,.62);opacity:0;transition:opacity .25s ease}
+.ev-zoom::before{content:"";position:absolute;left:9px;top:9px;width:11px;height:11px;border:2px solid #FBF0C2;border-radius:50%}
+.ev-zoom::after{content:"";position:absolute;left:20px;top:20px;width:7px;height:2px;background:#FBF0C2;transform:rotate(45deg);transform-origin:left center}
+.ev-open:hover .ev-zoom,.ev-open:focus-visible .ev-zoom{opacity:1}
+@media (hover:none){.ev-zoom{display:none}}
+.ev-foot{margin:18px 0 0}
+@media (max-width:640px){
+  .ev-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ev-card{padding:20px 14px 20px;border-radius:14px}
+}
+
+/* lightbox */
+.ev-lb{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;background:rgba(0,1,16,.985);padding:56px 72px 64px;touch-action:pan-y}
+.ev-lb[hidden]{display:none}
+.ev-lb-fig{margin:0;max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center;gap:10px}
+.ev-lb-img{display:block;max-width:100%;max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.ev-lb-cap{color:#FBF0C2;font:15px/1.45 "Source Sans 3","Helvetica Neue",Arial,sans-serif;text-align:center;max-width:52rem}
+.ev-lb-btn{position:absolute;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;border:1px solid rgba(219,153,29,.6);background:rgba(7,16,38,.85);color:#FBF0C2;font-size:30px;line-height:1;cursor:pointer;padding:0}
+.ev-lb-btn:hover{background:#0d1d45}
+.ev-lb-btn:focus-visible{outline:3px solid #E3BF7E;outline-offset:2px}
+.ev-lb-close{top:12px;right:14px;font-size:32px}
+.ev-lb-prev{left:12px;top:50%;transform:translateY(-50%)}
+.ev-lb-next{right:12px;top:50%;transform:translateY(-50%)}
+.ev-lb-count{position:absolute;top:22px;left:18px;color:#B8A880;font:600 14px/1 "Source Sans 3","Helvetica Neue",Arial,sans-serif;letter-spacing:.08em}
+body.ev-lb-open{overflow:hidden}
+@media (max-width:640px){
+  .ev-lb{padding:60px 8px 76px}
+  .ev-lb-img{max-height:calc(100vh - 170px);max-height:calc(100dvh - 170px)}
+  .ev-lb-prev,.ev-lb-next{top:auto;bottom:12px;transform:none}
+  .ev-lb-prev{left:calc(50% - 64px)}
+  .ev-lb-next{right:calc(50% - 64px)}
+}
+@media (prefers-reduced-motion:reduce){.ev-open img,.ev-zoom{transition:none}}
+
+/* light corporate home page */
+body.corp .ev-area{background:#fff}
+body.corp .ev-eyebrow,body.corp .ev-kicker{color:#8A6422}
+body.corp .ev-title{color:#0B1929}
+body.corp .ev-card{background:#F7F5EF;border:1px solid #DDDCD6;border-left:3px solid #C5A05E}
+body.corp .ev-card-title{color:#0B1929;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}
+body.corp .ev-meta{color:#3F5062}
+body.corp .ev-thanks{color:#3F5062}
+body.corp .ev-link{color:#8A6422;font-weight:700;text-decoration:none}
+body.corp .ev-link:hover{text-decoration:underline}
+body.corp .ev-open{box-shadow:0 6px 16px rgba(11,25,41,.14)}
+
+/* dark publishing page */
+body:not(.corp) .ev-area{margin-top:0}
+body:not(.corp) .ev-eyebrow,body:not(.corp) .ev-kicker{color:var(--bp-accent-gold)}
+body:not(.corp) .ev-title,body:not(.corp) .ev-card-title{color:var(--bp-text)}
+body:not(.corp) .ev-card{background:#071026;border:1px solid var(--bp-line);box-shadow:0 12px 28px rgba(0,0,0,.28)}
+body:not(.corp) .ev-card:hover{transform:none}
+body:not(.corp) .ev-meta{color:var(--bp-muted)}
+body:not(.corp) .ev-thanks{color:var(--bp-text)}
+body:not(.corp) .ev-link{color:var(--bp-accent-gold)}
+
+/* optional visible caption under a photo */
+.ev-fig{margin:0}
+.ev-cap{line-height:1.4;font-size:.92rem;padding:8px 4px 2px;font-style:italic}
+body.corp .ev-cap{color:#3F5062}
+body:not(.corp) .ev-cap{color:var(--bp-muted)}
+
+/* publishing.html: the bento tile is already the card, so drop the inner frame */
+body:not(.corp) .tile.ev-area > .ev-head{margin-bottom:14px}
+body:not(.corp) .tile.ev-area .ev-card{background:none;border:0;box-shadow:none;padding:0}
