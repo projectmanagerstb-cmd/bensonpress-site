@@ -138,3 +138,16 @@
   .fa-cover-card{transform:none!important}
   .fa-tab:hover{transform:none}
 }
+
+/* Home page (index.html, body.corp "c-" design): fit the showcase into the light corporate theme.
+   Only loaded differences: body.corp recolors headings dark navy and links brown, so restore the
+   showcase palette here. The showcase is otherwise self-contained. */
+body.corp .c-fa-home{padding:56px 0 44px;background:linear-gradient(#F7F5EF,#EFEADF)}
+body.corp #featured-author.fa-cinema{color:var(--bp-text);font-family:"Source Sans 3","Helvetica Neue",Arial,sans-serif;line-height:1.65}
+body.corp #featured-author.fa-cinema h2,body.corp #featured-author.fa-cinema h3{color:var(--bp-text);font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}
+body.corp #featured-author.fa-cinema a.btn{color:var(--bp-accent-gold)}
+body.corp #featured-author.fa-cinema a.btn.solid{background:var(--bp-accent-gold);color:var(--bp-button-text)}
+body.corp #featured-author.fa-cinema a.btn:hover,body.corp #featured-author.fa-cinema a.btn.solid:hover{background:var(--bp-button-hover);color:var(--bp-button-text)}
+body.corp #featured-author.fa-cinema .fa-tab,body.corp #featured-author.fa-cinema .fa-pause{font-family:"Source Sans 3","Helvetica Neue",Arial,sans-serif}
+body.corp #featured-author.fa-cinema blockquote{margin-left:0;margin-right:0}
+@media(max-width:820px){body.corp .c-fa-home{padding:32px 0 28px}}

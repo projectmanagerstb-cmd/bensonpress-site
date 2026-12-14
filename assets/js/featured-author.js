@@ -63,7 +63,15 @@
     if(pause)pause.hidden=reduce.matches||reelStopped;
   }
   if('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){visible=es[0].isIntersecting;syncLive();},{threshold:.35}).observe(root);
+    /* On screen = at least 35% of the showcase is visible, OR (for the tall mobile layout, where the
+       whole showcase can't fit in the viewport) it covers at least 35% of the viewport.
+       A hidden in-page view (e.g. index.html .c-page[hidden]) makes the showcase non-intersecting,
+       so the reel pauses when the Publishing view is hidden and resumes when it is shown again. */
+    new IntersectionObserver(function(es){
+      var e=es[0];
+      visible=e.isIntersecting&&(e.intersectionRatio>=.35||e.intersectionRect.height>=.35*window.innerHeight);
+      syncLive();
+    },{threshold:[0,.05,.1,.15,.2,.25,.3,.35,.5,.75,1]}).observe(root);
   }else{visible=true;}
   reduce.addEventListener&&reduce.addEventListener('change',syncLive);
 
