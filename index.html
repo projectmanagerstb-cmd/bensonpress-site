@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261124">
 <link rel="stylesheet" href="landing.css?v=20261210-docs">
+<link rel="stylesheet" href="assets/css/featured-author.css?v=20261213-home">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -151,6 +152,66 @@
 </section>
 <section class="c-page" id="publishing" data-title="Publishing">
 <div class="c-pagehead"><div class="c-wrap"><p class="c-eyebrow c-eyebrow-light">Publishing</p><h1>Publishing</h1><p>Stories that matter. Knowledge that lasts.</p></div></div>
+<section class="c-sec c-fa-home"><div class="c-wrap">
+<!-- FEATURED AUTHOR (December 2026): cinematic J. Collins showcase, same markup as publishing.html#featured-author.
+     Styles: assets/css/featured-author.css (+ home-page overrides at its end). Behavior: assets/js/featured-author.js -->
+<article class="tile tile-feature span-12 fa-cinema" id="featured-author" aria-labelledby="fa-title" data-fa>
+<div class="fa-bar fa-bar-top">
+<p class="fa-bar-title"><span class="fa-rec" aria-hidden="true"></span>Featured Author <span aria-hidden="true">&middot;</span> Now Featuring</p>
+<p class="fa-bar-meta"><span>A Feature Presentation</span><span aria-hidden="true">&middot;</span><span>December 2026</span></p>
+</div>
+<div class="fa-screen">
+<div class="fa-backdrops" aria-hidden="true">
+<img class="fa-backdrop is-active" src="assets/img/j-collins-compassionate-companion-bg.webp" alt="" width="160" height="269" decoding="async">
+<img class="fa-backdrop" src="assets/img/j-collins-christian-reflection-guide-bg.webp" alt="" width="160" height="240" decoding="async">
+</div>
+<div class="fa-beam" aria-hidden="true"></div>
+<div class="fa-vignette" aria-hidden="true"></div>
+<div class="fa-grain" aria-hidden="true"></div>
+<div class="fa-frame" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="fa-tc">TC 01:00:00:00</span></div>
+<div class="fa-stage">
+<div class="fa-covers">
+<figure class="fa-cover is-active" data-edition="0" data-tilt>
+<div class="fa-cover-card"><picture><source srcset="assets/img/j-collins-compassionate-companion.webp" type="image/webp"><img src="assets/img/j-collins-compassionate-companion.jpg" alt="Cover of Reinventing Yourself Without Losing Yourself: A Compassionate Companion for Gently Navigating Life's Transitions by J. Collins" width="833" height="1400" decoding="async" fetchpriority="high"></picture><span class="fa-sheen" aria-hidden="true"></span></div>
+</figure>
+<figure class="fa-cover" data-edition="1" data-tilt>
+<div class="fa-cover-card"><picture><source srcset="assets/img/j-collins-christian-reflection-guide.webp" type="image/webp"><img src="assets/img/j-collins-christian-reflection-guide.jpg" alt="Cover of Reinventing Yourself Without Losing Yourself: A Christian's Reflection Guide for Life's Transitions by J. Collins" width="900" height="1350" loading="lazy" decoding="async"></picture><span class="fa-sheen" aria-hidden="true"></span></div>
+</figure>
+</div>
+<div class="fa-info">
+<p class="fa-credit">Guest author <span aria-hidden="true">&middot;</span> not a Benson Press title</p>
+<h2 id="fa-title">Reinventing Yourself <span>Without Losing Yourself</span></h2>
+<p class="fa-by">A reflective guide for life&rsquo;s transitions <span aria-hidden="true">&middot;</span> by <strong>J. Collins</strong></p>
+<div class="fa-panels">
+<section class="fa-panel is-active" id="fa-panel-0" role="tabpanel" aria-labelledby="fa-tab-0" data-edition="0">
+<p class="fa-edition-label">Edition I <span aria-hidden="true">&middot;</span> Non-religious guide</p>
+<h3>A Compassionate Companion for Gently Navigating Life&rsquo;s Transitions</h3>
+<blockquote class="fa-quote"><p>You&rsquo;re not broken. But something doesn&rsquo;t feel right anymore.</p></blockquote>
+<p class="fa-blurb">&ldquo;A place to pause. To reflect. To notice what you&rsquo;ve been carrying&mdash; and what you may be ready to let go of.&rdquo;</p>
+<dl class="fa-credits"><div><dt>Format</dt><dd>Kindle edition</dd></div><div><dt>Length</dt><dd>23 pages</dd></div><div><dt>Released</dt><dd>March 16, 2026</dd></div><div><dt>Language</dt><dd>English</dd></div></dl>
+<p class="actions"><a class="btn solid" href="https://www.amazon.com/dp/B0GSP6ZSHZ" target="_blank" rel="noopener">See it on Amazon</a></p>
+</section>
+<section class="fa-panel" id="fa-panel-1" role="tabpanel" aria-labelledby="fa-tab-1" data-edition="1">
+<p class="fa-edition-label">Edition II <span aria-hidden="true">&middot;</span> Faith-based guide</p>
+<h3>A Christian&rsquo;s Reflection Guide for Life&rsquo;s Transitions</h3>
+<blockquote class="fa-quote"><p>You&rsquo;re not broken. But something feels different.</p></blockquote>
+<p class="fa-blurb">&ldquo;This faith-based companion offers a gentle space to slow down, reflect, and reconnect&mdash; not just with yourself, but with God.&rdquo;</p>
+<dl class="fa-credits"><div><dt>Format</dt><dd>Kindle edition</dd></div><div><dt>Length</dt><dd>42 pages</dd></div><div><dt>Released</dt><dd>March 17, 2026</dd></div><div><dt>Language</dt><dd>English</dd></div></dl>
+<p class="actions"><a class="btn solid" href="https://www.amazon.com/dp/B0GSTJJZR5" target="_blank" rel="noopener">See it on Amazon</a></p>
+</section>
+</div>
+</div>
+</div>
+</div>
+<div class="fa-bar fa-bar-bottom">
+<div class="fa-tabs" role="tablist" aria-label="Choose an edition to spotlight">
+<button type="button" class="fa-tab" role="tab" id="fa-tab-0" aria-selected="true" aria-controls="fa-panel-0" data-edition="0"><span class="fa-tab-num">I</span><span class="fa-tab-text"><strong>The Compassionate Companion</strong><small>Non-religious guide</small></span></button>
+<button type="button" class="fa-tab" role="tab" id="fa-tab-1" aria-selected="false" aria-controls="fa-panel-1" tabindex="-1" data-edition="1"><span class="fa-tab-num">II</span><span class="fa-tab-text"><strong>A Christian&rsquo;s Reflection Guide</strong><small>Faith-based guide</small></span></button>
+</div>
+<button type="button" class="fa-pause" aria-pressed="false" hidden>Pause reel</button>
+</div>
+</article>
+</div></section>
 <section class="c-sec"><div class="c-wrap">
 <div class="c-feature">
 <picture><img src="slap.jpg" alt="Cover of BlackOPS:SLAP" width="600" height="783" loading="lazy"></picture>
@@ -169,7 +230,6 @@
 <article class="c-book"><picture><source srcset="boldly-me.webp" type="image/webp"><img src="boldly-me.jpg" alt="Cover of Boldly Me" width="1000" height="1293" loading="lazy"></picture><h3>Boldly Me</h3><p>The Boy Beyond the Mirror</p><a href="boldly-me.html">Details &rarr;</a></article>
 <article class="c-book"><picture><img src="pmo.jpg" alt="Cover of Establishing A PMO" width="324" height="500" loading="lazy"></picture><h3>Establishing A PMO</h3><p>A guidebook for project management professionals</p><a href="publishing.html#establishing-a-pmo">Details &rarr;</a></article>
 <article class="c-book"><picture><img src="pmo_ai.jpg" alt="Cover of Working in a PMO with AI" width="700" height="1006" loading="lazy"></picture><h3>Working in a PMO with AI</h3><p>Coming soon. Release date to be announced.</p></article>
-<article class="c-book"><picture><source srcset="assets/img/j-collins-compassionate-companion.webp" type="image/webp"><img src="assets/img/j-collins-compassionate-companion.jpg" alt="Cover of Reinventing Yourself Without Losing Yourself by J. Collins" width="833" height="1400" loading="lazy"></picture><h3>Reinventing Yourself Without Losing Yourself</h3><p>Featured author J. Collins</p><a href="publishing.html#featured-author">See the feature &rarr;</a></article>
 <article class="c-book"><picture><source srcset="assets/img/girls-in-green.webp" type="image/webp"><img src="assets/img/girls-in-green.jpg" alt="Cover of The Girls In Green by Toni Mo" width="1000" height="1499" loading="lazy"></picture><h3>The Girls In Green</h3><p>Previously featured: Toni Mo</p><a href="publishing.html#previously-featured">See the feature &rarr;</a></article>
 </div></div></section>
 <section class="c-sec"><div class="c-wrap c-two">
@@ -425,5 +485,6 @@ Sorry, your browser cannot play this video. <a href="assets/video/raci_who_is_ac
 <script src="site.js?v=20261120"></script>
 <script src="assets/js/cart.js?v=20261121"></script>
 <script src="assets/js/landing.js?v=20261209-pilot"></script>
+<script src="assets/js/featured-author.js?v=20261213-home" defer></script>
 </body>
 </html>
