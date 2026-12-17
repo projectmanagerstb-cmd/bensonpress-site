@@ -9,8 +9,10 @@
   var tcEl=root.querySelector('.fa-tc');
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
   var current=0;
+  /* Single-book feature (no edition tabs): keep the one cover and panel active. */
 
   function setActive(i,focus){
+    if(!tabs.length)return;
     current=(i+tabs.length)%tabs.length;
     tabs.forEach(function(t,n){
       var on=n===current;
