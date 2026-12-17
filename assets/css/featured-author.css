@@ -109,8 +109,8 @@
 .fa-cinema:not(.is-ready) .fa-bar-bottom{display:none}
 
 /* previously featured card */
-#previously-featured{grid-template-columns:84px 1fr;align-items:start}
-#previously-featured h3{margin:.1em 0 .2em}
+#previously-featured,#featured-author ~ .pf-prev,.pf-prev{grid-template-columns:84px 1fr;align-items:start}
+#previously-featured h3,.pf-prev h3{margin:.1em 0 .2em}
 
 @media(max-width:820px){
   .fa-bar{padding:9px 14px}
@@ -128,7 +128,7 @@
   .fa-pause{width:100%}
   .fa-bar-bottom{padding:12px 14px}
   .fa-cinema:not(.is-ready) .fa-covers{grid-auto-flow:row}
-  #previously-featured{grid-template-columns:70px 1fr}
+  #previously-featured,.pf-prev{grid-template-columns:70px 1fr}
 }
 @media(prefers-reduced-motion:reduce){
   .fa-cinema *,.fa-cinema *::before,.fa-cinema *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
@@ -151,3 +151,9 @@ body.corp #featured-author.fa-cinema a.btn:hover,body.corp #featured-author.fa-c
 body.corp #featured-author.fa-cinema .fa-tab,body.corp #featured-author.fa-cinema .fa-pause{font-family:"Source Sans 3","Helvetica Neue",Arial,sans-serif}
 body.corp #featured-author.fa-cinema blockquote{margin-left:0;margin-right:0}
 @media(max-width:820px){body.corp .c-fa-home{padding:32px 0 28px}}
+
+/* Single-book feature (D. A. Wilson): bottom letterbox bar with no edition switcher */
+#featured-author.fa-cinema .fa-bar-bottom .fa-bar-meta{margin:0 auto}
+
+/* Single-book feature (D. A. Wilson): bottom letterbox bar with no edition switcher */
+#featured-author.fa-cinema .fa-bar-bottom .fa-bar-meta{margin:0 auto}
