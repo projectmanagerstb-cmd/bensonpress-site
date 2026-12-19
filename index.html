@@ -421,6 +421,12 @@ Sorry, your browser cannot play this video. <a href="assets/video/raci_who_is_ac
 <input type="hidden" name="_captcha" value="true">
 <input type="hidden" name="source" value="bensonpress.com Technology &amp; Innovation section">
 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="pilot-request-type" class="c-pilot-full">What are you requesting?
+<select id="pilot-request-type" name="Request type" required>
+<option value="Founding pilot partner">Founding pilot partner</option>
+<option value="RACI Preview access">RACI Preview access (see a read-only sample)</option>
+</select>
+</label>
 <label for="pilot-name">Name<input id="pilot-name" name="Name" type="text" required autocomplete="name"></label>
 <label for="pilot-email">Work email<input id="pilot-email" name="email" type="email" required autocomplete="email"></label>
 <label for="pilot-company">Company<input id="pilot-company" name="Company" type="text" required autocomplete="organization"></label>
@@ -434,8 +440,8 @@ Sorry, your browser cannot play this video. <a href="assets/video/raci_who_is_ac
 <option value="51+">51+</option>
 </select>
 </label>
-<label for="pilot-why" class="c-pilot-full">Why do you want to join the pilot?<textarea id="pilot-why" name="Why" required maxlength="1000"></textarea></label>
-<button class="c-btn" type="submit">Send pilot request</button>
+<label for="pilot-why" class="c-pilot-full"><span id="pilot-why-label">Why do you want to join the pilot?</span><textarea id="pilot-why" name="Why" required maxlength="1000"></textarea></label>
+<button class="c-btn" type="submit" id="pilot-submit">Send pilot request</button>
 </form>
 </div>
 <aside class="c-pilot-side">
@@ -506,7 +512,7 @@ Sorry, your browser cannot play this video. <a href="assets/video/raci_who_is_ac
 </div></footer>
 <script src="site.js?v=20261120"></script>
 <script src="assets/js/cart.js?v=20261121"></script>
-<script src="assets/js/landing.js?v=20261214-events"></script>
+<script src="assets/js/landing.js?v=20261219-preview"></script>
 <script src="assets/js/featured-author.js?v=20261217-rhythm" defer></script>
 <script src="assets/js/events-gallery.js?v=20261214" defer></script>
 </body>

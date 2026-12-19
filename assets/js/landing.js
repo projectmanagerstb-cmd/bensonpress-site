@@ -70,6 +70,31 @@
      scroll without changing the hash, so the Technology & Innovation page stays visible. */
   var pilotThanks = document.getElementById("pilot-thanks");
   if (pilotThanks && new URLSearchParams(location.search).get("sent") === "pilot") pilotThanks.hidden = false;
+
+  /* RACI Preview option on the pilot form: the choice sets the email subject so preview requests are
+     labeled clearly in the inbox. Both choices still go to sean@bensonpress.com through FormSubmit. */
+  var requestType = document.getElementById("pilot-request-type");
+  if (requestType) {
+    var pilotForm = requestType.form;
+    var pilotSubject = pilotForm.querySelector('input[name="_subject"]');
+    var pilotNext = pilotForm.querySelector('input[name="_next"]');
+    var whyLabel = document.getElementById("pilot-why-label");
+    var pilotSubmit = document.getElementById("pilot-submit");
+    var syncRequestType = function () {
+      var preview = requestType.value === "RACI Preview access";
+      if (pilotSubject) pilotSubject.value = preview ? "RACI Preview access request" : "RACI Enterprise founding pilot request";
+      if (pilotNext) pilotNext.value = preview ? "https://bensonpress.com/?sent=preview#technology" : "https://bensonpress.com/?sent=pilot#technology";
+      if (whyLabel) whyLabel.textContent = preview ? "What would you like to see in RACI Preview?" : "Why do you want to join the pilot?";
+      if (pilotSubmit) pilotSubmit.textContent = preview ? "Request RACI Preview access" : "Send pilot request";
+    };
+    if (new URLSearchParams(location.search).get("request") === "preview") requestType.value = "RACI Preview access";
+    requestType.addEventListener("change", syncRequestType);
+    syncRequestType();
+  }
+  if (pilotThanks && new URLSearchParams(location.search).get("sent") === "preview") {
+    pilotThanks.textContent = "Thank you. Your RACI Preview access request is on its way to sean@bensonpress.com.";
+    pilotThanks.hidden = false;
+  }
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest('a[href^="#"]:not([data-page])');
     if (!a) return;
