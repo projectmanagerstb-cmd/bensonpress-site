@@ -11,6 +11,8 @@
 
   function current() {
     var h = (location.hash || "").replace("#", "");
+    // Old links to the "Previously Featured Authors" group now open Past Features
+    if (h === "books-previously-featured" && ids.indexOf("past-features") >= 0) return "past-features";
     // Books page classification anchors (#books-...) keep the Books page visible
     if (h.indexOf("books-") === 0 && ids.indexOf("books") >= 0) return "books";
     return ids.indexOf(h) >= 0 ? h : "home";

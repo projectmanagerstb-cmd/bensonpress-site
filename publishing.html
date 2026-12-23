@@ -27,7 +27,7 @@
 <script>
 /* Old links into this page: the Featured Author now lives on Publications (index.html#publishing),
    and Events is its own page (index.html#events). Book links (#establishing-a-pmo etc.) stay here. */
-(function(){var h=location.hash;if(h==="#featured-author")location.replace("index.html#publishing");else if(h==="#events")location.replace("index.html#events");})();
+(function(){var h=location.hash;if(h==="#featured-author")location.replace("index.html#publishing");else if(h==="#events")location.replace("index.html#events");else if(h==="#previously-featured"||h==="#previously-featured-authors")location.replace("index.html#past-features");else if(h==="#past-features"||h==="#books")location.replace("index.html"+h);})();
 </script>
 </head>
 <body class="pub-area pub-books">
@@ -35,7 +35,7 @@
 <header class="site"><div class="wrap"><a class="brand" href="index.html"><picture class="brand-lockup"><source srcset="brand/quill-lockup-600.webp?v=20261110 1x, brand/quill-lockup-1200.webp?v=20261110 2x" type="image/webp"><img src="brand/quill-lockup-600.png?v=20261110" alt="Benson Press" width="600" height="281"></picture><picture class="brand-mark"><source srcset="brand/quill-mark.webp?v=20261110" type="image/webp"><img src="brand/quill-mark.png?v=20261110" alt="" width="256" height="246"></picture></a>
 <input class="nav-check" id="nav-check" type="checkbox" aria-controls="site-nav">
 <label class="nav-toggle" for="nav-check"><span class="nav-bars" aria-hidden="true"></span><span class="when-closed">Menu</span><span class="when-open">Close</span></label>
-<nav id="site-nav" class="pub-nav" aria-label="Publications navigation"><ul><li class="pub-nav-label" aria-hidden="true">Publications</li><li><a href="index.html#publishing">Publications</a></li><li><a href="publishing.html" aria-current="page">Books</a></li><li class="pub-nav-back"><a href="index.html#home">&larr; Benson Press Home</a></li><li class="nav-cart"><a href="cart.html">Cart</a></li></ul></nav><a class="cart-icon-link" href="cart.html" data-cart-link aria-label="Cart"><svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.17 14.75l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25z"/></svg><span class="cart-badge" data-cart-count hidden></span></a></div></header>
+<nav id="site-nav" class="pub-nav" aria-label="Publications navigation"><ul><li class="pub-nav-label" aria-hidden="true">Publications</li><li><a href="index.html#publishing">Featured Author</a></li><li><a href="index.html#past-features">Past Features</a></li><li><a href="publishing.html" aria-current="page">Books</a></li><li><a href="index.html#blackops-saga">BLACK OPS: The Saga</a></li><li class="pub-nav-back"><a href="index.html#home">&larr; Benson Press Home</a></li><li class="nav-cart"><a href="cart.html">Cart</a></li></ul></nav><a class="cart-icon-link" href="cart.html" data-cart-link aria-label="Cart"><svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.17 14.75l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7.42c-.14 0-.25-.11-.25-.25z"/></svg><span class="cart-badge" data-cart-count hidden></span></a></div></header>
 <main id="main">
 <section><div class="wrap">
 <header class="page-head">
@@ -43,7 +43,7 @@
 <h1>Books</h1>
 <hr class="rule">
 </header>
-<nav class="class-jump" aria-label="Book classifications"><span>Jump to:</span> <a href="#blackops-saga">The BlackOPS Saga</a> <a href="#children-young-readers">Children &amp; Young Readers</a> <a href="#guidebooks">Guidebooks</a> <a href="#previously-featured-authors">Previously Featured Authors</a></nav>
+<nav class="class-jump" aria-label="Book classifications"><span>Jump to:</span> <a href="#blackops-saga">The BlackOPS Saga</a> <a href="#children-young-readers">Children &amp; Young Readers</a> <a href="#guidebooks">Guidebooks</a> <a href="index.html#past-features">Past Features</a></nav>
 <div class="bento book-class" id="blackops-saga">
 <article class="tile span-12">
 <h2>The BlackOPS Saga</h2>
@@ -147,39 +147,7 @@
 <p><em>Transforming Project, Program, and Portfolio Management Through Artificial Intelligence.</em> Release date to be announced.</p>
 </article>
 </div>
-<div class="bento book-class" id="previously-featured-authors">
-<article class="tile span-12 class-head"><p class="eyebrow">Previously Featured Authors</p><h2>Previously Featured Authors</h2></article>
-<article class="tile tile-mini span-12 pf-prev" id="previously-featured">
-<picture><source srcset="assets/img/j-collins-compassionate-companion.webp" type="image/webp"><img src="assets/img/j-collins-compassionate-companion.jpg" alt="Cover of Reinventing Yourself Without Losing Yourself: A Compassionate Companion for Gently Navigating Life's Transitions by J. Collins" width="833" height="1400" loading="lazy"></picture>
-<div>
-<p class="meta">Previously featured &middot; December 2026</p>
-<h3>Reinventing Yourself Without Losing Yourself</h3>
-<p class="meta">J. Collins &middot; A Compassionate Companion for Gently Navigating Life&rsquo;s Transitions</p>
-<p>&ldquo;A place to pause. To reflect. To notice what you&rsquo;ve been carrying&mdash; and what you may be ready to let go of.&rdquo; Kindle edition, 23 pages.</p>
-<p class="actions"><a class="btn" href="https://www.amazon.com/dp/B0GSP6ZSHZ" target="_blank" rel="noopener">See it on Amazon</a></p>
-</div>
-</article>
-<article class="tile tile-mini span-12 pf-prev">
-<picture><source srcset="assets/img/j-collins-christian-reflection-guide.webp" type="image/webp"><img src="assets/img/j-collins-christian-reflection-guide.jpg" alt="Cover of Reinventing Yourself Without Losing Yourself: A Christian's Reflection Guide for Life's Transitions by J. Collins" width="900" height="1350" loading="lazy"></picture>
-<div>
-<p class="meta">Previously featured &middot; December 2026</p>
-<h3>Reinventing Yourself Without Losing Yourself</h3>
-<p class="meta">J. Collins &middot; A Christian&rsquo;s Reflection Guide for Life&rsquo;s Transitions</p>
-<p>&ldquo;This faith-based companion offers a gentle space to slow down, reflect, and reconnect&mdash; not just with yourself, but with God.&rdquo; Kindle edition, 42 pages.</p>
-<p class="actions"><a class="btn" href="https://www.amazon.com/dp/B0GSTJJZR5" target="_blank" rel="noopener">See it on Amazon</a></p>
-</div>
-</article>
-<article class="tile tile-mini span-12 pf-prev">
-<picture><source srcset="assets/img/girls-in-green.webp" type="image/webp"><img src="assets/img/girls-in-green.jpg" alt="Cover of The Girls In Green by Toni Mo" width="1000" height="1499" loading="lazy"></picture>
-<div>
-<p class="meta">Previously featured &middot; November 2026</p>
-<h3>The Girls In Green</h3>
-<p class="meta">Toni Mo &middot; Short Stories About the Culture Within the Military That Stands Against the Women Who Serve</p>
-<p>Some battles don't end when the uniform comes off. A collection of fictional short stories inspired by real experiences and the culture that many women encounter while serving in the military. Paperback, 85 pages, $10.00.</p>
-<p class="actions"><a class="btn" href="https://www.amazon.com/dp/B0HBTDT1FM" target="_blank" rel="noopener">Buy on Amazon</a></p>
-</div>
-</article>
-</div>
+<div class="bento book-class c-past-link"><article class="tile span-12"><p class="prose">Looking for guest authors from earlier Featured Author spotlights? <a href="index.html#past-features">See Past Features &rarr;</a></p></article></div>
 <div class="bento book-class book-class-invite">
 <article class="tile span-12 featured-invite"><p>Are you an up-and-coming author?</p><a class="btn solid" href="mailto:sean@bensonpress.com?subject=Featured%20Book%20Submission">Submit your book to be featured</a></article>
 </div>
