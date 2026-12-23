@@ -1,0 +1,47 @@
+/* Publications area: Publications-only menu, Books classifications (EDI-135) */
+
+/* hidden attribute must win over layout display rules */
+.c-links[hidden]{display:none!important}
+
+/* Publications menu (index.html) */
+body.corp .c-pub-links ul{gap:22px}
+body.corp .c-pub-label{color:#E9C98D;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-right:auto;padding:4px 12px;border:1px solid rgba(233,201,141,.45);border-radius:999px}
+body.corp .c-pub-back a{border:1px solid rgba(233,201,141,.6);border-radius:8px;padding:7px 12px}
+body.corp .c-pub-back a:hover{background:rgba(233,201,141,.12)}
+@media (max-width:900px){
+  body.corp .c-pub-label{margin:10px 0 4px;align-self:flex-start}
+  body.corp .c-pub-back a{display:inline-block;margin-top:10px;border-bottom:1px solid rgba(233,201,141,.6)}
+}
+
+/* Publications landing: link onward to Books */
+body.corp .c-pub-next{background:#fff;border-top:1px solid #E3DED1}
+body.corp .c-pub-links-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+body.corp .c-pub-next .c-panel{background:#F7F5EF;border:1px solid #DDDCD6;border-top:3px solid #C5A05E;border-radius:14px;padding:28px}
+body.corp .c-pub-next h2{margin-top:0}
+@media (max-width:760px){body.corp .c-pub-links-row{grid-template-columns:1fr}}
+
+/* Books page (index.html#books): each classification is its own band */
+body.corp .c-class-nav{background:#0B1929;color:#fff;padding:12px 0;position:sticky;top:0;z-index:5}
+body.corp .c-class-nav .c-wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+body.corp .c-class-nav span{font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#E9C98D}
+body.corp .c-class-nav a{color:#fff;text-decoration:none;font-size:.86rem;font-weight:600;border-bottom:1px solid rgba(255,255,255,.35)}
+body.corp .c-class-nav a:hover{color:#E9C98D;border-bottom-color:#E9C98D}
+body.corp .c-class{border-top:4px solid #C5A05E;scroll-margin-top:70px}
+body.corp .c-class:nth-of-type(even){background:#F1ECE1}
+body.corp .c-class-head{border-left:4px solid #C5A05E;padding-left:18px;margin-bottom:8px;max-width:60rem}
+body.corp .c-class-head .c-intro{margin-bottom:14px}
+body.corp .c-books-3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px}
+@media (max-width:760px){body.corp .c-books-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Books page (publishing.html, dark) */
+.pub-nav .pub-nav-label{color:var(--bp-accent-gold);font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:4px 12px;border:1px solid var(--bp-line);border-radius:999px;margin-right:8px}
+.pub-nav .pub-nav-back a{border:1px solid var(--bp-accent-gold);border-radius:8px;padding:6px 12px}
+.book-class{margin-top:34px;padding:22px;border:1px solid var(--bp-line);border-top:3px solid var(--bp-accent-gold);border-radius:18px;background:rgba(255,255,255,.025);scroll-margin-top:90px}
+.book-class + .book-class{margin-top:40px}
+.book-class > .tile.span-12:first-child{background:none;border:0;box-shadow:none;padding:4px 4px 0}
+.book-class > .tile.span-12:first-child:hover{transform:none;box-shadow:none}
+.class-jump{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:6px 0 0;padding:12px 16px;border:1px solid var(--bp-line);border-radius:12px}
+.class-jump span{font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bp-accent-gold)}
+.class-jump a{font-weight:600}
+.book-class-invite{border-top-width:1px;background:none}
+@media (max-width:640px){.book-class{padding:14px;border-radius:14px}}
