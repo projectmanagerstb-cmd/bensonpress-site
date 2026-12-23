@@ -2,14 +2,19 @@
   var pages = Array.prototype.slice.call(document.querySelectorAll(".c-page"));
   if (!pages.length) return;
   var ids = pages.map(function (p) { return p.id; });
-  var links = Array.prototype.slice.call(document.querySelectorAll("#c-links a"));
+  var links = Array.prototype.slice.call(document.querySelectorAll(".c-links a"));
   var menu = document.querySelector(".c-menu");
   var nav = document.getElementById("c-links");
+  var pubNav = document.getElementById("c-pub-links");
+  var navs = Array.prototype.slice.call(document.querySelectorAll(".c-links"));
   document.documentElement.classList.add("js-pages");
 
   function current() {
     var h = (location.hash || "").replace("#", "");
-    if (h === "events") return "publishing"; // Events area lives inside the Publishing view
+    // Old links to the "Previously Featured Authors" group now open Past Features
+    if (h === "books-previously-featured" && ids.indexOf("past-features") >= 0) return "past-features";
+    // Books page classification anchors (#books-...) keep the Books page visible
+    if (h.indexOf("books-") === 0 && ids.indexOf("books") >= 0) return "books";
     return ids.indexOf(h) >= 0 ? h : "home";
   }
 
@@ -24,18 +29,26 @@
     var tmp = document.createElement("textarea");
     tmp.innerHTML = t || "";
     document.title = (id === "home" ? "Benson Press | Knowledge into action" : tmp.value + " | Benson Press");
-    if (nav) nav.classList.remove("open");
+    // Publications and Books use the Publications-only menu; every other page uses the main menu.
+    var page0 = document.getElementById(id);
+    var usePub = !!(pubNav && page0 && page0.getAttribute("data-nav") === "publications");
+    if (nav) nav.hidden = usePub;
+    if (pubNav) pubNav.hidden = !usePub;
+    document.body.classList.toggle("pub-mode", usePub);
+    navs.forEach(function (n) { n.classList.remove("open"); });
     if (menu) menu.setAttribute("aria-expanded", "false");
   }
 
   if (menu && nav) {
     menu.addEventListener("click", function () {
-      var open = nav.classList.toggle("open");
+      var active = navs.filter(function (n) { return !n.hidden; })[0] || nav;
+      var open = active.classList.toggle("open");
       menu.setAttribute("aria-expanded", String(open));
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && nav.classList.contains("open")) {
-        nav.classList.remove("open");
+      var openNav = navs.filter(function (n) { return n.classList.contains("open"); })[0];
+      if (e.key === "Escape" && openNav) {
+        openNav.classList.remove("open");
         menu.setAttribute("aria-expanded", "false");
         menu.focus();
       }
@@ -54,14 +67,14 @@
   });
 
   function scrollForHash() {
-    var ev = document.getElementById("events");
-    if (location.hash === "#events" && ev) ev.scrollIntoView({ block: "start" });
+    var h = (location.hash || "").replace("#", "");
+    var t = h.indexOf("books-") === 0 ? document.getElementById(h) : null;
+    if (t) t.scrollIntoView({ block: "start" });
     else window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", function () { show(current()); scrollForHash(); });
   show(current());
-  if (location.hash === "#events") {
-    // images above may still be loading; settle, then jump to the Events area
+  if ((location.hash || "").indexOf("#books-") === 0) {
     window.addEventListener("load", function () { scrollForHash(); });
     setTimeout(scrollForHash, 300);
   }
