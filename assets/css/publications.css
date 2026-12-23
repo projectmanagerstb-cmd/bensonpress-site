@@ -46,7 +46,7 @@ body.corp .c-books-3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900
 .book-class-invite{border-top-width:1px;background:none}
 @media (max-width:640px){.book-class{padding:14px;border-radius:14px}}
 
-/* Past Features and BLACK OPS: The Saga views (EDI-135 follow-up) */
+/* Past Features and BlackOPS: The Saga views (EDI-135 follow-up) */
 body.corp .c-pub-links ul{gap:18px}
 body.corp .c-past-link p{margin:0}
 body.corp .c-saga-lg{width:240px;max-width:100%}
